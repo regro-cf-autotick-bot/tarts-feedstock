@@ -1,5 +1,5 @@
 {% set name = "tarts" %}
-{% set version = "0.0.0a7" %}  # Update this to your current version
+{% set version = "4" %}  # Update this to your current version
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/PetchMa/TARTS/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: df58ad91d27415cacf7a4ffeeb5cd6e248cba7a8f210db890af3e88ef6a723dd
+  sha256: feb3bd8873d3f951848c65b87dfaa15a5368d5e12f28276fcd3fe141e5e45e08
 
 build:
   noarch: python
